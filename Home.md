@@ -38,10 +38,12 @@ Edit settings.txt file. 1 -- enable, 0 -- disable.
 7. If you want to use steam companion bot, write you cookies to steam_companion_cookies.txt
 
 
-Program idea: 1) Firstly bot enter giveaways grom you wishlist
+###Program main idea: 
 
-2) After bot search giveaways from searc.txt
+1. Firstly bot enter giveaways grom your steam wishlist (if enable)
 
-3) In end, bot enter to all giveaways, random
+2. After bot search giveaways from search list (search.txt)
 
-4) Bot sleep near 1 hour
+3. In end, bot enter to all giveaways, random
+
+4. If coins not enough, bot go to sleep near 1 house.
