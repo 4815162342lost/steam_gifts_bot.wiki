@@ -23,4 +23,4 @@ cd C:/Python35/Scripts/
 python.exe sg.py
 ```
 
-If you do not understand, google "how to run python scripts"
+If you do not understand, google "how to run python 3 scripts"
