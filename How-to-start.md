@@ -1,5 +1,4 @@
 #### Linux
-0. Remove `#/usr/bin/python3` from file sg.py
 1. Install requirements modules via apt or pip3 (watch main wiki page)
 `apt install python3-requests`
  or 
@@ -10,9 +9,11 @@
 3. Run script. `./sg.py`
 
 #### Windows
-1. Install [Python3](https://www.python.org/downloads/windows/)
+1. Remove `#/usr/bin/python3` from file sg.py
 
-2. Install additional modules (watch "Requirements modules for Python (for Windows)" section from main wiki page). Use pip3. On cmd:
+2. Install [Python3](https://www.python.org/downloads/windows/)
+
+3. Install additional modules (watch "Requirements modules for Python (for Windows)" section from main wiki page). Use pip3. On cmd:
 ```
 cd C:/Python35/Scripts/
 pip.exe install <modulename>
