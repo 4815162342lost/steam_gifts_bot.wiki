@@ -1,4 +1,5 @@
 #### Linux
+0. Remove `#/usr/bin/python3` from file sg.py
 1. Install requirements modules via apt or pip3 (watch main wiki page)
 `apt install python3-requests`
  or 
