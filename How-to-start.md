@@ -1,0 +1,20 @@
+#### Linux
+1. Install requirements modules via apt or pip3 (watch main wiki page)
+`apt install python3-requests`
+ or 
+`pip3 install requests`
+
+2. Change current directory by `cd`
+
+3. Run script. `./sg.py`
+
+#### Windows
+1. Install [Python3](https://www.python.org/downloads/windows/)
+
+2. Install additional modules (watch "Requirements modules for Python (for Windows)" section from main wiki page). Use pip3. On cmd:
+`cd C:/Python35/Scripts/`
+`pip.exe install <modulename>`
+
+3. Run script 
+`cd C:/Python35/Scripts/`
+`python.exe sg.py`
