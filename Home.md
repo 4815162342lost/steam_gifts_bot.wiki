@@ -2,27 +2,41 @@ Welcome to the steam gifts bot wiki!
 
 Program Written on Python3.
 
-# Description
+### Description
 Bot for https://www.steamgifts.com/
 
-# Requirements
+### Requirements
 python 3 
 
-# Requirements modules for Python (for Windows)
+### Requirements modules for Python (for Windows)
 time, requests, random, bs4, os, json, platform, re, sys, subprocess, datetime
 
-# Requirements modules for Python (for Linux)
+### Requirements modules for Python (for Linux)
 all windows-modules + notify2, gi
 
-Before strating:
+### Program settings
+Edit settings.txt file. 1 -- enable, 0 -- disable.
+* giveaways_from_banners enter to "big" giveaways (often from developers)
+* whishlist -- enter to giveaways from you steam wishlist ( https://www.steamgifts.com/giveaways/search?type=wishlist )
+* search_list -- enable or disable search list
+* random_list -- enter to random giveaways. If it disable, sleep after wishlist or searchlist.
+* steam_companion_bot -- enable or disable https://steamcompanion.com/gifts/ bot
 
-1) change "os.chdir("/home/vodka/scripts/python/steam_gifts/")" 181 line to you path.
+### Before starting
+1. Change os.chdir("/home/vodka/scripts/python/steam_gifts/")" on 12 line to you path. (For example to C:\Python34\Scripts\Steam_gifts\)
 
-2) edit "search.txt" at your wish
+2. Edit "search.txt" according to your desire. **WARNING!** Only utf-8 encoding. Use [Notepad++](https://notepad-plus-plus.org/download/v6.9.2.html) on Windows.
 
-3) edit cookie.txt. For show cookies you may use https://addons.mozilla.org/ru/firefox/addon/view-cookies/ for firefox or find instruction on google for you browser.
+3. Edit cookie.txt. For show cookies you may use [view-cookies](https://addons.mozilla.org/ru/firefox/addon/view-cookies/) for Firefox or find instruction on google for you browser.
 
-4) Edit you browser headers. 186 line. You may show you header by http://www.procato.com/my+headers/ . You must edit every time when you browser was updated.
+4. Edit you browser headers on user_agent.txt. You may show you header by http://www.procato.com/my+headers/ . You must edit file every time when you browser was updated or you change OS.
+
+5. Enter link to bad_giveaways_link.txt for adding giveaways to blacklist
+
+6.  Enter game names in black_list_games_name.txt for adding games on blacklist. Copy game name from staemgifts site. Game name on file must match on 100% with steam-gifts site.
+
+7. If you want to use steam companion bot, write you cookies to steam_companion_cookies.txt
+
 
 Program idea: 1) Firstly bot enter giveaways grom you wishlist
 
