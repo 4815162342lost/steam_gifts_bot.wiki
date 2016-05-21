@@ -12,7 +12,8 @@
 1. Install [Python3](https://www.python.org/downloads/windows/)
 
 2. Install additional modules (watch "Requirements modules for Python (for Windows)" section from main wiki page). Use pip3. On cmd:
-```cd C:/Python35/Scripts/
+```
+cd C:/Python35/Scripts/
 pip.exe install <modulename>
 ```
 
@@ -21,3 +22,5 @@ pip.exe install <modulename>
 cd C:/Python35/Scripts/
 python.exe sg.py
 ```
+
+If you do not understand, google "how to run python scripts"
