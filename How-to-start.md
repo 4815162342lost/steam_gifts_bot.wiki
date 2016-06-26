@@ -1,8 +1,8 @@
 #### Linux
 1. Install requirements modules via apt or pip3 (watch main wiki page)
-`apt install python3-requests`
+`apt install python3-<modulename>`
  or 
-`pip3 install requests`
+`pip3 install <modulename>`
 
 2. Change current directory by `cd`
 
