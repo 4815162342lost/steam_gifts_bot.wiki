@@ -6,7 +6,7 @@ Program Written on Python3.
 Bot for https://www.steamgifts.com/
 
 #### Requirements
-python 3 
+python 3. And "beep" on Linux. (sudo apt install beep)
 
 #### Requirements modules for Python (for Windows)
 time, requests, random, bs4, os, json, platform, re, sys, subprocess, datetime
