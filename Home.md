@@ -11,9 +11,11 @@ python 3
 
 #### Requirements modules for Python (for Windows)
 time, requests, random, bs4, os, json, platform, re, sys, subprocess, datetime
+WARNING! Some modules is contained in standard python 3 modules and not need to install (for example, requests, bs4, re, datetime).
 
 #### Requirements modules for Python (for Linux)
 all windows-modules + notify2, gi
+use `pip3 install requests bs4 datetime notify2 gi`
 
 #### Program settings
 Edit settings.txt file. 1 -- is enable, 0 -- is disable.
