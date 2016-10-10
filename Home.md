@@ -28,19 +28,17 @@ Edit settings.txt file. 1 -- is enable, 0 -- is disable.
 * steam_companion_bot -- enable or disable https://steamcompanion.com/gifts/ bot (Temporally site are not working)
 
 #### Before starting
-1. Change os.chdir("/home/vodka/scripts/python/steam_gifts/")" on 12 line to your directory. (For example to C:\Python34\Scripts\Steam_gifts\)
+1. Edit "search.txt" according to your desire. **WARNING!** Only utf-8 encoding. Use [Notepad++](https://notepad-plus-plus.org/download/v6.9.2.html) on Windows
 
-2. Edit "search.txt" according to your desire. **WARNING!** Only utf-8 encoding. Use [Notepad++](https://notepad-plus-plus.org/download/v6.9.2.html) on Windows
+2. Edit cookie.txt. For show cookies you may use [view-cookies](https://addons.mozilla.org/ru/firefox/addon/view-cookies/) for Firefox or find instruction on google for your browser
 
-3. Edit cookie.txt. For show cookies you may use [view-cookies](https://addons.mozilla.org/ru/firefox/addon/view-cookies/) for Firefox or find instruction on google for your browser
+3. Edit your browser headers on user_agent.txt. You may show you header by http://www.procato.com/my+headers/ . You must edit file every time when your browser was updated or your will change OS
 
-4. Edit your browser headers on user_agent.txt. You may show you header by http://www.procato.com/my+headers/ . You must edit file every time when your browser was updated or your will change OS
+4. Insert link to bad_giveaways_link.txt for adding giveaways to blacklist
 
-5. Insert link to bad_giveaways_link.txt for adding giveaways to blacklist
+5.  Add game names on black_list_games_name.txt for adding games to blacklist. Copy game name from staemgifts site. Name of game  on file must match on 100% with steam-gifts site
 
-6.  Add game names on black_list_games_name.txt for adding games to blacklist. Copy game name from staemgifts site. Name of game  on file must match on 100% with steam-gifts site
-
-7. If you want to use steam companion bot, write you cookies to steam_companion_cookies.txt
+6. If you want to use steam companion bot, write you cookies to steam_companion_cookies.txt
 
 
 #### Program main idea: 
