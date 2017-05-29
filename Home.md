@@ -25,7 +25,6 @@ Edit settings.txt file. 1 -- is enable, 0 -- is disable.
 * whishlist -- enter to giveaways from your steam wishlist ( https://www.steamgifts.com/giveaways/search?type=wishlist )
 * search_list -- enable or disable search list (search.txt file)
 * random_list -- enter to random giveaways.
-* steam_companion_bot -- enable or disable https://steamcompanion.com/gifts/ bot (Temporally site are not working)
 
 #### Before starting
 1. Edit "search.txt" according to your desire. **WARNING!** Only utf-8 encoding. Use [Notepad++](https://notepad-plus-plus.org/download/v6.9.2.html) on Windows
