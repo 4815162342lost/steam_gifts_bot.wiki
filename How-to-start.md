@@ -1,4 +1,7 @@
 #### Linux
+0. Edit necessary settings and cookie
+Read https://github.com/4815162342lost/steam_gifts_bot/wiki section 'Before starting'
+
 1. Install requirements modules via apt or pip3 (watch main wiki page)
 `apt install python3-<modulename>`
  or 
