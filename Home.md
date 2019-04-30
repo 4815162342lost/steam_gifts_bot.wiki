@@ -10,7 +10,7 @@ python 3
 "Beep" utility on Linux (sudo apt install beep)
 
 #### Requirements modules for Python (for Windows)
-time, requests, random, bs4, os, json, platform, re, sys, subprocess, datetime
+requests, bs4, platform
 
 **WARNING!** Some modules are a standard python 3 modules and not needed to install (for example time, random, os, json, platform, re, sys, subprocess).
 
