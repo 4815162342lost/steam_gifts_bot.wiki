@@ -1,23 +1,53 @@
 Welcome to the steam gifts bot wiki!
-
 Program is Written in Python3.
 
-#### Description
-Bot for https://www.steamgifts.com/
+#### Installation
+There are 2 ways available for installation on Linux: via **git clone** and **deb-package** for Debian-based distros. Warning: tested only on Ubuntu 18.04+
 
 #### Requirements
-python 3
+We need Python 3.6+. Earlier version of python is not supported due to f-strings and etc.
 "Beep" utility on Linux (sudo apt install beep)
 
-#### Requirements modules for Python (for Windows)
-requests, bs4, platform
+#### Requirements additional modules for Python on Windows
+requests, bs4
 
-**WARNING!** Some modules are a standard python 3 modules and not needed to install (for example time, random, os, json, platform, re, sys, subprocess).
+#### Requirements additional modules for Python on Linux
+notify2, gi, requests, bs4
 
-#### Requirements modules for Python (for Linux)
-All windows-modules + notify2, gi
+#### Very important steps before installation
+Firstly, you need save your browser user-agent.<br>
+Please, visit http://www.procato.com/my+headers/ website and save your **User-Agent**.<br> For example: _Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:66.0) Gecko/20100101 Firefox/66.0_<br>
 
-use `pip3 install requests bs4 datetime notify2 gi`
+Secondary, you should extract steamgifts cookie. <br>For extract cookies you can use [cookie-editor](https://addons.mozilla.org/en-US/firefox/addon/cookie-editor/) for Firefox or find instruction on google for your browser. We need **PHPSESSID** cookie.
+
+#### Installation on Debian-based Linux via apt
+You can easy install application via apt as follow:<br>
+`wget -O /tmp/sg.deb https://github.com/4815162342lost/steam_gifts_bot/blob/master/create_deb_package_sources/steamgiftsbot.deb`<br>
+`sudo apt install /tmp/sg.deb`
+
+After that you should put your **user-agent** and **cookie to** _settings.cfg_ file. Open _settings.cfg_ via any text editor (for example, via **nano**)<br>
+`sudo nano /etc/steam_gifts/settings.cfg`<br>
+And put **user-agent** and **cookie** to appropriate sections.<br>
+And restart systemd-service:<br>
+`sudo systemctl restart steam_gifts.service`<br>
+Via following command you can activate the service on boot:<br>
+`sudo systemctl enable steam_gifts.service`<br>
+After starting please, check the logs and make sure that all OK:<br>
+`journalctl -u steam_gifts.service -f`<br>
+
+You should wait at least 5 min. No output during several minutes is OK. Script want to sleep after start :-)
+
+#### Manual installation 
+Firstly, please, copy the repository:<br>
+git clone https://github.com/4815162342lost/steam_gifts_bot<br>
+Change the current directory:<br>
+`cd steam_gifts_bot`<br>
+After that you should put your **user-agent** and **cookie to** _settings.cfg_ file. Open _settings.cfg_ via any text editor (for example, via **nano**)<br>
+`sudo nano ./settings.cfg`<br>
+And put **user-agent** and **cookie** to appropriate sections.<br>
+Finally, you can run the script:<br>
+`./sg.py`<br>
+Of course you can add the script to autostart via any way.
 
 #### Program settings
 Edit settings.cfg file. 1 -- is enable, 0 -- is disable.
