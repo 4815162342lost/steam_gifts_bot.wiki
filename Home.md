@@ -22,7 +22,7 @@ Secondary, you should extract steamgifts cookie. <br>For extract cookies you can
 
 #### Installation on Debian-based Linux via apt
 You can easy install application via apt as follow:<br>
-`wget -O /tmp/sg.deb https://github.com/4815162342lost/steam_gifts_bot/blob/master/create_deb_package_sources/steamgiftsbot.deb`<br>
+`wget -O /tmp/sg.deb https://github.com/4815162342lost/steam_gifts_bot/raw/master/create_deb_package_sources/steamgiftsbot.deb`<br>
 `sudo apt install /tmp/sg.deb`
 
 After that you should put your **user-agent** and **cookie to** _settings.cfg_ file. Open _settings.cfg_ via any text editor (for example, via **nano**)<br>
