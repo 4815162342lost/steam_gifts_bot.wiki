@@ -50,7 +50,17 @@ After that you should put your **user-agent** and **cookie to** _settings.cfg_ f
 And put **user-agent** and **cookie** to appropriate sections.<br>
 Finally, you can run the script:<br>
 `./sg.py`<br>
-Of course you can add the script to autostart via any way.
+Of course you can add the script to autostart via any way. Most good idea -- via systemd-service.
+Example (just change paths): https://github.com/4815162342lost/steam_gifts_bot/blob/master/create_deb_package_sources/steamgiftsbot/etc/systemd/system/steam_gifts.service
+
+Just create file **/etc/systemd/system/steam_gifts.service**
+Put content above and change paths.
+Reload daemons and enable autostart:
+```
+systemctl daemon-reload
+systemctl enable steam_gifts.service
+```
+
 
 #### Program settings
 Edit settings.cfg file. 1 -- is enable, 0 -- is disable.
@@ -68,10 +78,10 @@ Edit settings.cfg file. 1 -- is enable, 0 -- is disable.
 
 4. Insert link to bad_giveaways_link.txt for adding giveaways to blacklist
 
-5.  Add game names on black_list_games_name.txt for adding games to blacklist. Copy game name from staemgifts site. Name of game on file must match on 100% with steam-gifts site
+5.  Add game names on black_list_games_name.txt for adding games to blacklist. Copy game name from steamgifts site. Name of game on file must match on 100% with steam-gifts site
 
 #### Program main idea: 
-1. Firstly bot enter giveaways grom your steam wishlist (if enable)
+1. Firstly bot enter giveaways from your steam wishlist (if enable)
 
 2. After bot search giveaways from search list (search.txt)
 
