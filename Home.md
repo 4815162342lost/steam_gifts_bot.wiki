@@ -55,10 +55,10 @@ Example (just change paths): https://github.com/4815162342lost/steam_gifts_bot/b
 
 Just create file **/etc/systemd/system/steam_gifts.service**
 Put content above and change paths.
-Reload daemons and enable autostart:
+Reload daemons and enable autostart, run service:
 ```
 systemctl daemon-reload
-systemctl enable steam_gifts.service
+systemctl enable --now steam_gifts.service
 ```
 
 
