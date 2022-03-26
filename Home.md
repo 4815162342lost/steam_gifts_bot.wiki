@@ -13,6 +13,9 @@ requests, bs4
 
 #### Requirements additional modules for Python on Linux
 notify2, gi, requests, bs4
+```
+sudo apt install python3-gi python3-notify2 python3-requests python3-bs4
+```
 
 #### Very important steps before installation
 Firstly, you need save your browser user-agent.<br>
