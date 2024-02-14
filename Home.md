@@ -67,6 +67,7 @@ Edit settings.cfg file. 1 -- is enable, 0 -- is disable.
 * giveaways_from_banners enter to "big" giveaways (often from developers)
 * whishlist -- enter to giveaways from your steam wishlist ( https://www.steamgifts.com/giveaways/search?type=wishlist )
 * search_list -- enable or disable search list (search.txt file)
+* recommended -- enter to giveaways from your steam recommended (https://www.steamgifts.com/giveaways/search?type=recommended )
 * random_list -- enter to random giveaways.
 
 #### Before starting
